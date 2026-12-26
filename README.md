@@ -15,13 +15,12 @@ To reproduce the experimental results reported in the paper, readers should foll
 
 We thank **Steven Ta (Princeton University)** for bringing this detail to our attention.
 
+## Getting started
 
 ```bash
 Please run td3_fans.py in offline
 ```
 All of the baseline algorithms come from the code library $\mathcal{CORL}$: https://github.com/tinkoff-ai/CORL. All experiments run on a server equipped with an Intel® Xeon® Gold 6254 CPU @ 3.10GHz and NVIDIA GeForce RTX 3090 GPU.
-
-## Getting started
 
 ```bash
 git clone https://github.com/tinkoff-ai/CORL.git && cd CORL
